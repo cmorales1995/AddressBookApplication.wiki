@@ -16,6 +16,7 @@ A.2) List of Classes: with a brief description of purpose, discuss any data stru
 
 # Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
+<img width="859" alt="UML" src="https://github.com/cmorales1995/AddressBookApplication/assets/124088173/883d52d0-c48b-4c0e-b73a-9490f6af4c0b">
 
 # Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 [Project 1 By Cesar Morales - Work instances.pdf](https://github.com/cmorales1995/AddressBookApplication/files/14421027/Project.1.By.Cesar.Morales.-.Work.instances.pdf)
