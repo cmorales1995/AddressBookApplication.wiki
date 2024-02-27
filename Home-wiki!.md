@@ -20,6 +20,9 @@ C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object A
 # Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 [Project 1 By Cesar Morales - Work instances.pdf](https://github.com/cmorales1995/AddressBookApplication/files/14421027/Project.1.By.Cesar.Morales.-.Work.instances.pdf)
 
+[Project 1 By Cesar Morales - Work instances.docx](https://github.com/cmorales1995/AddressBookApplication/files/14421052/Project.1.By.Cesar.Morales.-.Work.instances.docx)
+
+
 
 # Section E: Commit History [ Screen shots showing the GitHub repository commit]
 <img width="931" alt="Screenshot 2024-02-27 at 5 58 32 AM" src="https://github.com/cmorales1995/AddressBookApplication/assets/124088173/12833246-7435-42f9-97b8-31ee630a4986">
