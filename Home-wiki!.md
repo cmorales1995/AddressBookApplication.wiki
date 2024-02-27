@@ -1,24 +1,24 @@
 # Section A: Description: give a detailed description of how your system works including:
 
-A.1) State of System: a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
+A.1) State of System: The Whole project works but there are functions such as the Find that I did not manage to implement, There is some code there but the logic behind does not provide results required for this Project. Since I used a TreeMap, it's pre-sorted in a way although that does not matter since the function should be looking at the last name in order to grab a key but since I created my TreeMap with my object class, I could not find a way to find values and grab the exact key in order to display it to the console. Perhaps this would've been easier if I used a List of Strings.
+
 
 A.2) List of Classes: with a brief description of purpose, discuss any data structures/algorithms used for their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy, where n is the number of entries.
 
+**Menu** - This features a few functions that help the program function, this only function that is called in main and the rest of the classes are embedded inside the switch statements needed for user control flow.
+
+**AddressBook** -  AddressBook features a Treemap data structure which takes Integers for the Key and AddressEntry objects for each entry in the address book, I decided to use TreeMaps due to their sorting nature and their O(log n) time in setting objects in place. 
+
+**addressEntry** - This is a class that features all the necessary setters and getters in order to pass this object into the TreeMap. 
+
 # Section B: JavaDoc URL: [JavaDoc URL](https://cmorales1995.github.io/AddressBookApplication/)
+<img width="1433" alt="Screenshot 2024-02-27 at 6 01 06 AM" src="https://github.com/cmorales1995/AddressBookApplication/assets/124088173/987a6ee1-7218-4d9b-9870-1a511f7bfcc8">
 
 # Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
 
 # Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
-D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
 
-D.2) Work Instance 2: immediately following D.1 do a new AddressEntry object, followed by a listing
-Show result of a new listing to standard output
-
-D.3) Work Instance 3: immediately folllowing, do a removal of a entry followed by a listing
-
-D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
-Place screenshots of each find here.
 
 
 # Section E: Commit History [ Screen shots showing the GitHub repository commit]
